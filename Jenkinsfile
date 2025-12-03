@@ -3,7 +3,7 @@ pipeline{
 	stages{
 	stage('Build'){
 	steps{
-	echo "Build Docker Image"
+	echo "Building Docker Image"
 	bat "docker build -t myfirst ."
 	}
 	}
@@ -20,7 +20,7 @@ pipeline{
 	echo 'Pipeline completed successfully!'
 	}
 	failure{
-	echo 'Pipeline failed.Please check the logs'
+	echo 'Failed.Please check your logs once again'
 	}
 	
 	}
